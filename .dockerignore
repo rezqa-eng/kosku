@@ -1,0 +1,21 @@
+# Secret dan data lokal
+.env
+.env.*
+data/
+
+# Hasil sementara Python
+.venv/
+__pycache__/
+*.pyc
+
+# Tidak dibutuhkan saat aplikasi berjalan
+.git/
+.gitignore
+.vscode/
+tests/
+screenshots/
+Dockerfile
+.dockerignore
+*.md
+*.docx
+*.pdf
